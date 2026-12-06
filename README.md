@@ -200,8 +200,6 @@ Payments currently run in demo mode, so bookings are marked as paid immediately.
 
 ## Author
 
-<<<<<<< HEAD
 Elias Rerimoi - [@Rerry21](https://github.com/Rerry21)
 =======
 Elias Rerimoi - [@Rerry21](https://github.com/Rerry21)
->>>>>>> d927d956313c522f966422c85f0a42e565008944
