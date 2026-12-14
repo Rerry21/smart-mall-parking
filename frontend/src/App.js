@@ -4,7 +4,7 @@ import {
 } from 'react-router-dom';
 
 import DriverPortal   from './pages/driver/DriverPortal';
-import GuardPortal    from './pages/watchman/GuardPortal';
+import GuardPortal    from './pages/guard/GuardPortal';
 import AdminDashboard from './pages/admin/AdminDashboard';
 import AdminLogin     from './pages/admin/AdminLogin';
 import LandingPage    from './pages/LandingPage';
