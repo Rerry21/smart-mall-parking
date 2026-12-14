@@ -176,12 +176,8 @@ smart-mall-parking/
 
 ## License
 
-<<<<<<< HEAD
-[MIT](LICENSE)
-=======
 ## Author
 
 Elias Rerimoi - [@Rerry21](https://github.com/Rerry21)
 =======
 Elias Rerimoi - [@Rerry21](https://github.com/Rerry21)
->>>>>>> 67808b5d52924032a726abf07668a7450e7dd7b7
